@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Clock input feeds into a 4 bit counter as long as the switch is in the active position. When we switch it off, we can also reset the counter.
 
 ## How to test
 
-Explain how to use your project
+Flip the switch to the active position and watch the LED's display an increasing bit counter from 0-15.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Switch, Pushbutton, 4 LED's
